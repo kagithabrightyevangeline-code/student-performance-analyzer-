@@ -1,0 +1,5 @@
+{
+  "name": "Student Performance Analyzer",
+  "description": "An application to analyze daily student coding performance using AI. Input the day's requirements and student work to get an automated performance rating of Good, Medium, or Should Improve.",
+  "requestFramePermissions": []
+}
